@@ -8,6 +8,12 @@ NOORFRAME is an open creative framework and Claude skill for creators who want I
 
 Instead of relying on generic stock-footage sequences, NOORFRAME builds visual stories through light, water, weather, architecture, natural materials, symbolic objects, texture, scale, and deliberate camera movement.
 
+## Release and launch resources
+
+- [v0.1.0 release notes](RELEASE_NOTES.md)
+- [Public launch kit](LAUNCH_KIT.md)
+- [Project roadmap](ROADMAP.md)
+
 ## What NOORFRAME helps you create
 
 - Source-first Islamic story outlines and verification notes
