@@ -1,0 +1,71 @@
+name: Bug report
+description: Report a problem with NOORFRAME's instructions, templates, examples, or tests
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve NOORFRAME. Please describe the problem clearly and include only information needed to reproduce it.
+  - type: input
+    id: summary
+    attributes:
+      label: What happened?
+      description: A short, clear summary of the problem.
+      placeholder: The generated scene plan repeats the same camera direction...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the prompt or workflow steps that led to the issue. Remove private information.
+      placeholder: |
+        1. Open...
+        2. Ask NOORFRAME to...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - SKILL.md / core instructions
+        - Visual language references
+        - Islamic guidelines
+        - Storytelling framework
+        - Video templates
+        - Examples
+        - Tests / GitHub Actions
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Claude product/version, operating system, or other relevant details (if known).
+      placeholder: Claude Code, Windows 11
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Add relevant screenshots or details. Do not include API keys, passwords, private personal data, or other secrets.
+    validations:
+      required: false
