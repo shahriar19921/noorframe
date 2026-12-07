@@ -1,7 +1,6 @@
 name: Religious accuracy or source concern
 description: Flag a potentially inaccurate, unclear, or unsupported Islamic reference or claim
 title: "[Accuracy]: "
-labels: ["religious-accuracy"]
 body:
   - type: markdown
     attributes:
