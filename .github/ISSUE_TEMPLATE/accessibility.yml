@@ -1,0 +1,44 @@
+name: Accessibility feedback
+description: Report an accessibility barrier in the documentation, templates, or project materials
+title: "[Accessibility]: "
+labels: ["accessibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You do not need to disclose a disability or personal medical information. Please describe the barrier and the task you were trying to complete.
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What accessibility barrier did you encounter?
+      description: Describe what was difficult or unavailable.
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Where does it occur?
+      description: Include the file, heading, template, example, or workflow if known.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: What were you trying to do?
+      description: Explain how the barrier affected your task.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Relevant setup (optional)
+      description: Browser, operating system, assistive technology, zoom level, or other context, if you are comfortable sharing it.
+    validations:
+      required: false
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: If you have an idea for a fix or workaround, share it here.
+    validations:
+      required: false
