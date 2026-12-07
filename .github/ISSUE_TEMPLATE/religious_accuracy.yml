@@ -1,0 +1,55 @@
+name: Religious accuracy or source concern
+description: Flag a potentially inaccurate, unclear, or unsupported Islamic reference or claim
+title: "[Accuracy]: "
+labels: ["religious-accuracy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Religious accuracy is a core NOORFRAME principle. Please identify the exact wording and provide a reliable reference where possible. Do not present an interpretation or uncertain report as established fact.
+  - type: textarea
+    id: passage
+    attributes:
+      label: Exact wording or location
+      description: Quote the relevant passage or identify the file and section.
+    validations:
+      required: true
+  - type: dropdown
+    id: concern
+    attributes:
+      label: Type of concern
+      options:
+        - Quran quotation, translation, or attribution
+        - Hadith wording, grading, or attribution
+        - Tafsir or scholarly interpretation
+        - Seerah or historical report
+        - Unsupported or invented religious claim
+        - Distinction between source and creative narration
+        - Depiction or representation guidance
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Why might this be inaccurate or unclear?
+      description: Explain the concern. If you are unsure, say so; uncertainty is useful information.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: References or evidence
+      description: Provide source titles, chapter/verse or hadith identifiers, edition details, or reputable links where available. Please distinguish primary sources from commentary.
+      placeholder: Include enough detail for the maintainer to verify the reference.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Review
+      options:
+        - label: I have identified the wording or location as precisely as I can.
+          required: true
+        - label: I understand that this report will be reviewed and is not itself a religious ruling.
+          required: true
