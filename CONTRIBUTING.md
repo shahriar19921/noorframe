@@ -19,3 +19,16 @@ Thank you for helping improve NOORFRAME.
 
 ## Reporting issues
 Include file, expected behaviour, actual behaviour, and a minimal reproducible example. Do not include private data or unverified religious claims as facts.
+
+## Accessibility
+
+Please follow the project's [Accessibility statement](ACCESSIBILITY.md) when changing documentation, templates, examples, or other user-facing material.
+
+In particular:
+- Use logical headings, descriptive links, plain language, and simple layouts.
+- Add useful alt text to informative images; keep essential information available in text.
+- Do not rely on colour, sound, or visual position alone to communicate meaning.
+- Include captions or transcripts for audio/video examples when practical, and document known gaps.
+- In pull requests with substantial user-facing changes, briefly describe the accessibility considerations you checked.
+
+The current automated tests do not constitute an accessibility audit. Do not claim accessibility conformance or testing that has not been performed.
