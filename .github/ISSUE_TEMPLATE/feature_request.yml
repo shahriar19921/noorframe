@@ -1,0 +1,54 @@
+name: Feature request
+description: Suggest an improvement or new capability for NOORFRAME
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share the problem you are trying to solve. Ideas should fit NOORFRAME's focus on cinematic, faceless Islamic storytelling and source-first religious accuracy.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the creator need or limitation behind your suggestion.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to see?
+      description: Explain the feature or improvement you are proposing.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Example use case
+      description: How would a creator use this in a real workflow?
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Related area
+      options:
+        - Scriptwriting and voiceover
+        - Visual storytelling and prompts
+        - Camera and motion direction
+        - Sound design and editing
+        - Islamic source verification and safeguards
+        - Shorts / vertical video
+        - Long-form video
+        - Platform publishing
+        - Documentation / installation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any workaround or alternative you have tried.
+    validations:
+      required: false
