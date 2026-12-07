@@ -10,6 +10,8 @@ Instead of relying on generic stock-footage sequences, NOORFRAME builds visual s
 
 ## Release and launch resources
 
+- [Accessibility statement](ACCESSIBILITY.md)
+
 - [v0.1.0 release notes](RELEASE_NOTES.md)
 - [Public launch kit](LAUNCH_KIT.md)
 - [Project roadmap](ROADMAP.md)
