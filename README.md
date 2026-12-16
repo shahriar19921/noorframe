@@ -11,11 +11,11 @@ Instead of relying on generic stock-footage sequences, NOORFRAME builds visual s
 ## Documentation
 
 - [NOORFRAME documentation hub](docs/wiki/README.md) — getting started, workflow, creative framework, Islamic safeguards, templates, roadmap, contribution guidance, and FAQ.
+- [Technical case study](docs/case-study-noorframe.md) — problem definition, system architecture, workflow design, validation, tests, limitations and reproducible examples.
 
 ## Release and launch resources
 
 - [Accessibility statement](ACCESSIBILITY.md)
-
 - [v0.1.0 release notes](RELEASE_NOTES.md)
 - [Public launch kit](LAUNCH_KIT.md)
 - [Project roadmap](ROADMAP.md)
@@ -49,7 +49,7 @@ You do not need to know Git or use the command line to download it.
 1. Open the [NOORFRAME GitHub repository](https://github.com/shahriar19921/noorframe).
 2. Click the green **Code** button.
 3. Select **Download ZIP**.
-4. Once downloaded, extract/unzip the folder on your computer.
+4. Once downloaded, extract/unzip the folder.
 5. Open the extracted **noorframe** folder. The main instruction file is `SKILL.md`.
 
 You can also download individual files directly from GitHub if you only need the main skill and selected references.
