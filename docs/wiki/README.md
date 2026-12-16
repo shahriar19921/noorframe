@@ -19,6 +19,10 @@ Welcome to the NOORFRAME documentation.
 | [Contributing](contributing.md) | How to report issues and contribute improvements |
 | [FAQ and troubleshooting](faq.md) | Common questions, limitations and practical fixes |
 
+## Technical case study
+
+Read the [NOORFRAME technical case study](../case-study-noorframe.md) for the problem definition, logical system architecture, workflow design, validation mechanisms, automated testing methodology, technical limitations and reproducible examples.
+
 ## Quick links
 
 - [Main skill instructions](../../SKILL.md)
