@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">NOORFRAME illustrative storyboard output preview</title>
+<desc id="desc">A dark cinematic production board showing a visual bible, five timecoded scene cards, image and motion direction, and voice and sound handoff.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b1c"/><stop offset="1" stop-color="#202a27"/></linearGradient>
+  <linearGradient id="gold" x2="1"><stop stop-color="#d9a75b"/><stop offset="1" stop-color="#f0d5a0"/></linearGradient>
+  <linearGradient id="jade" x2="1"><stop stop-color="#315f55"/><stop offset="1" stop-color="#8cae92"/></linearGradient>
+  <linearGradient id="scene1" x2="0" y2="1"><stop stop-color="#77898c"/><stop offset="1" stop-color="#19272c"/></linearGradient>
+  <linearGradient id="scene2" x2="0" y2="1"><stop stop-color="#b8b5a2"/><stop offset="1" stop-color="#46534e"/></linearGradient>
+  <linearGradient id="scene3" x2="0" y2="1"><stop stop-color="#52746e"/><stop offset="1" stop-color="#172e2e"/></linearGradient>
+  <linearGradient id="scene4" x2="0" y2="1"><stop stop-color="#77818a"/><stop offset="1" stop-color="#2c3b42"/></linearGradient>
+  <linearGradient id="scene5" x2="0" y2="1"><stop stop-color="#a66f3c"/><stop offset="1" stop-color="#29251f"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="1000" fill="url(#bg)"/>
+<circle cx="1330" cy="110" r="180" fill="#b78345" opacity=".08" filter="url(#shadow)"/>
+<text x="64" y="92" fill="#f5eee1" font-family="Georgia,serif" font-size="62" letter-spacing="7">NOORFRAME</text>
+<text x="68" y="132" fill="#c8d0c9" font-family="Arial,sans-serif" font-size="23">STRUCTURED AI WORKFLOW · MULTIMEDIA STORYTELLING</text>
+<rect x="1265" y="54" width="270" height="58" rx="29" fill="url(#jade)"/>
+<text x="1400" y="91" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700">V0.2 · PREVIEW</text>
+<rect x="60" y="175" width="1480" height="180" rx="22" fill="#172322" stroke="#5b5d4f"/>
+<text x="92" y="222" fill="#e8c17f" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="2">VISUAL BIBLE</text>
+<text x="92" y="270" fill="#f1eee6" font-family="Arial,sans-serif" font-size="21">Palette</text>
+<rect x="205" y="247" width="52" height="28" rx="6" fill="#39484b"/><rect x="264" y="247" width="52" height="28" rx="6" fill="#647c70"/><rect x="323" y="247" width="52" height="28" rx="6" fill="#d5a15e"/>
+<text x="420" y="270" fill="#f1eee6" font-family="Arial,sans-serif" font-size="20">Rain slate · muted jade · warm amber</text>
+<text x="92" y="316" fill="#f1eee6" font-family="Arial,sans-serif" font-size="20">Motifs</text>
+<text x="205" y="316" fill="#c8d0c9" font-family="Arial,sans-serif" font-size="20">Water · reflected light · architectural threshold</text>
+<text x="900" y="270" fill="#f1eee6" font-family="Arial,sans-serif" font-size="20">Camera grammar</text>
+<text x="900" y="316" fill="#c8d0c9" font-family="Arial,sans-serif" font-size="20">Macro → wide → tracking → locked → pull-back</text>
+<text x="65" y="410" fill="#e8c17f" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="2">TIME-CODED SCENE PLAN</text>
+<g font-family="Arial,sans-serif">
+  <g transform="translate(60 440)"><rect width="280" height="330" rx="18" fill="#172322" stroke="#59635b"/><rect x="12" y="12" width="256" height="145" rx="12" fill="url(#scene1)"/><g fill="#dce6e4" opacity=".8"><circle cx="55" cy="45" r="5"/><circle cx="93" cy="76" r="4"/><circle cx="150" cy="50" r="6"/><circle cx="212" cy="105" r="4"/><path d="M25 130 Q120 95 252 128" stroke="#9cb3b4" stroke-width="3" fill="none"/></g><text x="18" y="190" fill="#e8c17f" font-size="17" font-weight="700">00:00–00:07</text><text x="18" y="224" fill="#f4f0e7" font-size="19" font-weight="700">THE WEIGHT</text><text x="18" y="258" fill="#c8d0c9" font-size="16">Macro rain on dark glass.</text><text x="18" y="284" fill="#c8d0c9" font-size="16">Locked camera; droplets</text><text x="18" y="310" fill="#c8d0c9" font-size="16">merge naturally.</text></g>
+  <g transform="translate(355 440)"><rect width="280" height="330" rx="18" fill="#172322" stroke="#59635b"/><rect x="12" y="12" width="256" height="145" rx="12" fill="url(#scene2)"/><path d="M35 150 L80 45 L125 150 M95 150 L145 40 L195 150 M160 150 L210 55 L255 150" fill="#4a5750" opacity=".8"/><path d="M22 142 H258" stroke="#d6d0b9" stroke-width="5"/><text x="18" y="190" fill="#e8c17f" font-size="17" font-weight="700">00:07–00:14</text><text x="18" y="224" fill="#f4f0e7" font-size="19" font-weight="700">NO WORDS</text><text x="18" y="258" fill="#c8d0c9" font-size="16">Empty stone courtyard.</text><text x="18" y="284" fill="#c8d0c9" font-size="16">Slow, balanced push-in.</text></g>
+  <g transform="translate(650 440)"><rect width="280" height="330" rx="18" fill="#172322" stroke="#59635b"/><rect x="12" y="12" width="256" height="145" rx="12" fill="url(#scene3)"/><path d="M25 48 Q130 70 255 35 L255 145 Q120 120 25 150Z" fill="#9ab9a7" opacity=".35"/><path d="M28 80 Q130 105 252 73 M28 112 Q130 137 252 105" stroke="#c4d9c8" stroke-width="4" fill="none"/><text x="18" y="190" fill="#e8c17f" font-size="17" font-weight="700">00:14–00:21</text><text x="18" y="224" fill="#f4f0e7" font-size="19" font-weight="700">TURNING</text><text x="18" y="258" fill="#c8d0c9" font-size="16">Water through stone channel.</text><text x="18" y="284" fill="#c8d0c9" font-size="16">Low lateral camera track.</text></g>
+  <g transform="translate(945 440)"><rect width="280" height="330" rx="18" fill="#172322" stroke="#59635b"/><rect x="12" y="12" width="256" height="145" rx="12" fill="url(#scene4)"/><path d="M15 85 Q70 30 130 78 T265 68 V150 H15Z" fill="#d1c6a6" opacity=".35"/><path d="M20 132 Q130 95 258 130" stroke="#e2c28c" stroke-width="3" fill="none"/><text x="18" y="190" fill="#e8c17f" font-size="17" font-weight="700">00:21–00:28</text><text x="18" y="224" fill="#f4f0e7" font-size="19" font-weight="700">PATIENCE</text><text x="18" y="258" fill="#c8d0c9" font-size="16">Clouds above a horizon.</text><text x="18" y="284" fill="#c8d0c9" font-size="16">Locked wide shot.</text></g>
+  <g transform="translate(1240 440)"><rect width="280" height="330" rx="18" fill="#172322" stroke="#59635b"/><rect x="12" y="12" width="256" height="145" rx="12" fill="url(#scene5)"/><path d="M70 150 V48 H210 V150 M95 150 V78 H185 V150" stroke="#edc17d" stroke-width="9" fill="none"/><path d="M110 150 L140 90 L170 150" fill="#edc17d" opacity=".45"/><text x="18" y="190" fill="#e8c17f" font-size="17" font-weight="700">00:28–00:35</text><text x="18" y="224" fill="#f4f0e7" font-size="19" font-weight="700">CONTINUE</text><text x="18" y="258" fill="#c8d0c9" font-size="16">Warm light at a threshold.</text><text x="18" y="284" fill="#c8d0c9" font-size="16">Slow pull-back to stillness.</text></g>
+</g>
+<rect x="60" y="805" width="1480" height="125" rx="20" fill="#172322" stroke="#59635b"/>
+<text x="92" y="850" fill="#e8c17f" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">VOICEOVER &amp; SOUND HANDOFF</text>
+<text x="92" y="890" fill="#d7ded7" font-family="Arial,sans-serif" font-size="19">Warm, measured narration · rain ambience · water detail · intentional pause before final line</text>
+<path d="M1030 875 l12 -20 12 40 12 -28 12 10 12 -18 12 32 12 -45 12 50 12 -22 12 11 12 -32 12 40 12 -20 12 10 12 -26 12 36 12 -15 12 7 12 -30 12 40 12 -20 12 8 12 -16 12 28 12 -35 12 45 12 -18 12 9 12 -24 12 30" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="975" text-anchor="middle" fill="#aab7ad" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">ILLUSTRATIVE PRODUCTION-PLAN PREVIEW · NOT A GENERATED VIDEO OR APP SCREENSHOT</text>
+</svg>
