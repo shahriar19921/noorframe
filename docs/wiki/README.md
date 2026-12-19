@@ -50,7 +50,7 @@ NOORFRAME provides structured instructions and creative direction for:
 
 ## Current project status
 
-The repository content has been updated for **v0.2.0 — Production Workflow Upgrades**. The release documentation and preview assets are included in the repository. The public GitHub release/tag should be treated as published only once it appears in the GitHub Releases page.
+The repository content and release notes have been prepared for **v0.2.0 — Production Workflow Upgrades**. The manual release workflow is available under GitHub Actions → Publish NOORFRAME release. The public tag and GitHub Release exist only after that workflow has been run successfully; check the Releases page before describing v0.2.0 as publicly released.
 
 ## Start here
 
