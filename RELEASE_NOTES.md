@@ -1,53 +1,70 @@
-# NOORFRAME v0.1.0 — Initial public release
+# NOORFRAME v0.2.0 — Production Workflow Upgrades
 
 **A cinematic visual storytelling system for faceless Islamic videos.**
 
-NOORFRAME is an open creative framework and Claude skill that helps creators plan emotionally engaging, visually distinctive, source-first Islamic videos.
+NOORFRAME v0.2.0 develops the original instruction pack into a more structured production-planning workflow. It helps creators move from a topic and source material to a documented creative brief, visual continuity bible, voice direction, timed scene plan and production handoff.
 
-## What's included
+## What's new
 
-- Core Claude skill instructions in `SKILL.md`
-- A distinctive visual language built around elemental and symbolic storytelling
-- Islamic content and source-verification safeguards
-- Camera direction and storytelling references
-- Templates for YouTube Shorts, cinematic long-form videos, and Quranic stories
-- Worked examples, including the stories of Musa and Yusuf and a short piece about the power of dua
-- A lightweight automated content-rule test suite and GitHub Actions workflow
+### 1. Visual continuity and cinematic presets
+- Added a reusable cinematic preset library.
+- Added guidance for palettes, materials, lighting logic, recurring motifs, camera grammar and continuity anchors.
+- Included starting points for reflective reminders, symbolic Quranic story environments, nature metaphors and emotional short-form videos.
 
-## What it does — and doesn't do
+### 2. Voice direction and ElevenLabs handoff
+- Added delivery, pacing, pause, emphasis and pronunciation guidance.
+- Added scene-level voice timing and a practical voice-platform handoff checklist.
+- NOORFRAME provides direction and narration text; audio generation remains the responsibility of the selected voice platform.
 
-NOORFRAME creates structured creative direction and production instructions: voiceover plans, visual bibles, scene prompts, motion prompts, sound design, and editing guidance.
+### 3. Image-to-video motion prompt packs
+- Added reusable patterns for locked-camera environmental motion, slow push-ins, lateral reveals, pull-backs, water/rain detail and match-cut planning.
+- Guidance is provider-neutral and can be adapted to Kling, Runway or other tools.
+- Provider-specific controls and compatibility must be checked against current official documentation.
 
-It does **not** generate finished images, video, or voice audio itself. Use it with your preferred AI generation and editing tools.
+### 4. Timecoded production sheets
+- Added a reusable scene production sheet for narration, timecodes, composition, image prompts, motion prompts, sound, transitions, continuity and approval status.
+
+### 5. End-to-end example
+- Added examples/rain-and-dua-production.md, demonstrating a full illustrative workflow from brief and accuracy ledger to scene planning, motion direction, voice handoff and human QA.
+
+### 6. Visual output preview
+- Added an illustrative storyboard/production-plan preview under docs/previews/.
+- The preview is a design mock-up showing the type of structured plan a compatible LLM may produce when supplied with NOORFRAME instructions.
+- It is not a screenshot from Claude or ChatGPT, not a rendered video, and not evidence that NOORFRAME generates media itself.
+
+## What NOORFRAME does — and does not do
+
+NOORFRAME creates structured creative direction and production instructions: source notes, voiceover plans, visual bibles, timecoded scenes, image prompts, motion prompts, sound design and editing guidance.
+
+It does **not** generate finished images, video or voice audio. Use it with your preferred AI generation and editing tools.
 
 ## Islamic content principles
 
-- Never depict Allah or the Prophets.
-- Do not invent Quranic verses, hadith, historical facts, or religious attributions.
-- Clearly distinguish Quran, hadith, tafsir, historical reports, interpretation, and creative narration.
+- Never depict Allah or prophets.
+- Do not invent Quranic verses, hadith, historical facts or religious attributions.
+- Clearly distinguish Quran, hadith, tafsir, historical reports, interpretation and creative narration.
 - Flag uncertain claims for verification rather than presenting them as fact.
 - Use symbolic environments and respectful visual storytelling.
+- Obtain knowledgeable human review before religious publication.
 
 ## Get started
 
-1. Download the source using **Code → Download ZIP** on the repository page.
+1. Download the source using Code → Download ZIP on the repository page.
 2. Extract the ZIP.
-3. Read `SKILL.md` and the relevant files in `references/` and `templates/`.
+3. Read SKILL.md and the relevant files in references/ and templates/.
 4. Add the skill folder to your Claude Code project, or upload the relevant files to a Claude Project/conversation.
-5. Ask Claude to follow NOORFRAME when developing your next video.
+5. Ask Claude or another compatible LLM to follow NOORFRAME when developing your next video.
 
-Full instructions: [README.md](README.md).
+Full instructions: README.md.
 
-## Roadmap
+## Validation and limitations
 
-The next planned iteration focuses on stronger visual continuity tools, cinematic presets, voice-direction guidance, motion-prompt packs, and production-ready scene sheets. These are roadmap items, not features included in v0.1.0.
-
-See [ROADMAP.md](ROADMAP.md).
+The repository includes automated tests for selected file structure, required content safeguards, templates, examples and relative Markdown links. These checks do not execute Claude, authenticate religious sources, generate media or evaluate rendered videos. Human review remains essential.
 
 ## Feedback and contributions
 
-Creators are welcome to try the framework, report issues, suggest improvements, and contribute examples. Please review [CONTRIBUTING.md](CONTRIBUTING.md).
+Creators are welcome to try the framework, report issues, suggest improvements and contribute examples. Please review CONTRIBUTING.md.
 
 ---
 
-**Release status:** Initial public framework release. Automated content-rule tests are included; this release has not been independently validated through end-to-end generation in every third-party AI/video tool.
+**Release status:** Production workflow upgrade. External end-to-end media generation has not been independently validated across all third-party tools.
