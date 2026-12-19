@@ -23,10 +23,19 @@ class NooRFrameRepositoryTests(unittest.TestCase):
             self.assertIn(phrase, skill)
 
     def test_all_templates_have_core_production_sections(self):
-        for template in ("templates/youtube-shorts.md", "templates/cinematic-longform.md", "templates/quranic-stories.md"):
+        for template in ("templates/youtube-shorts.md", "templates/cinematic-longform.md", "templates/quranic-stories.md", "templates/scene-production-sheet.md"):
             content = self.read(template).lower()
-            self.assertTrue(any(term in content for term in ("voiceover", "script")), template)
+            self.assertTrue(any(term in content for term in ("voiceover", "script", "narration")), template)
             self.assertTrue(any(term in content for term in ("visual", "scene", "shot")), template)
+
+    def test_v020_reference_pack_exists(self):
+        for reference in ("references/cinematic-presets.md", "references/voice-direction.md", "references/motion-prompt-packs.md"):
+            self.read(reference)
+
+    def test_v020_example_and_preview_exist(self):
+        self.read("examples/rain-and-dua-production.md")
+        self.read("docs/previews/README.md")
+        self.assertTrue((ROOT / "docs/previews/storyboard-preview.svg").is_file())
 
     def test_references_exist(self):
         for reference in ("references/visual-language.md", "references/islamic-guidelines.md", "references/camera-directions.md", "references/storytelling-framework.md"):
@@ -38,9 +47,11 @@ class NooRFrameRepositoryTests(unittest.TestCase):
             self.assertTrue("symbolic" in content or "verify" in content, example)
             self.assertTrue("never depict" in content or "no human" in content, example)
 
-    def test_readme_documents_installation_and_testing(self):
+    def test_readme_documents_installation_testing_and_v020(self):
         readme = self.read("README.md")
         self.assertIn("Claude Code", readme)
+        self.assertIn("ChatGPT", readme)
+        self.assertIn("v0.2.0", readme)
         self.assertIn("python -m unittest discover -s tests -v", readme)
         self.assertTrue((ROOT / "LICENSE").is_file())
 
