@@ -1,0 +1,59 @@
+name: Publish NOORFRAME release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to publish (for this release, use v0.2.0)"
+        required: true
+        default: "v0.2.0"
+      prerelease:
+        description: "Mark this release as a prerelease"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out selected commit
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Validate release inputs
+        env:
+          RELEASE_TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Tag must use semantic version format, for example v0.2.0"
+            exit 1
+          fi
+          if git rev-parse "$RELEASE_TAG" >/dev/null 2>&1; then
+            echo "Tag already exists: $RELEASE_TAG"
+            exit 1
+          fi
+          if [[ ! -f RELEASE_NOTES.md ]]; then
+            echo "RELEASE_NOTES.md is missing"
+            exit 1
+          fi
+
+      - name: Create GitHub release and version tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.tag }}
+          PRERELEASE: ${{ inputs.prerelease }}
+          TARGET_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          args=(release create "$RELEASE_TAG" --target "$TARGET_SHA" --title "NOORFRAME $RELEASE_TAG — Production Workflow Upgrades" --notes-file RELEASE_NOTES.md)
+          if [[ "$PRERELEASE" == "true" ]]; then
+            args+=(--prerelease)
+          fi
+          gh "${args[@]}"
+          gh release view "$RELEASE_TAG"
