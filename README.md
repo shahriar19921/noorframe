@@ -2,157 +2,122 @@
 
 **A cinematic visual storytelling system for faceless Islamic videos.**
 
-NOORFRAME is an open creative framework and Claude skill for creators who want Islamic videos to feel emotionally powerful, visually distinctive, respectful, and carefully sourced.
+NOORFRAME is an open, instruction-driven creative framework for creators who want Islamic videos to feel emotionally powerful, visually distinctive, respectful and carefully sourced.
 
 > **Creative principle: let the world carry the meaning.**
 
-Instead of relying on generic stock-footage sequences, NOORFRAME builds visual stories through light, water, weather, architecture, natural materials, symbolic objects, texture, scale, and deliberate camera movement.
+Instead of relying on generic stock-footage sequences, NOORFRAME builds visual stories through light, water, weather, architecture, natural materials, symbolic objects, texture, scale and deliberate camera movement.
 
-## Documentation
+## What's new in v0.2.0
 
-- [NOORFRAME documentation hub](docs/wiki/README.md) — getting started, workflow, creative framework, Islamic safeguards, templates, roadmap, contribution guidance, and FAQ.
-- [Technical case study](docs/case-study-noorframe.md) — problem definition, system architecture, workflow design, validation, tests, limitations and reproducible examples.
+- **Visual continuity bibles** — reusable palette, lighting, material, environment and motif anchors.
+- **Cinematic presets** — starting points for reflective reminders, symbolic Quranic story environments, nature metaphors and emotional shorts.
+- **Voice direction** — narration pacing, pauses, emphasis, pronunciation and scene timing, including an ElevenLabs handoff guide.
+- **Motion prompt packs** — provider-neutral image-to-video patterns adaptable to Kling, Runway and other tools after checking their current documentation.
+- **Timecoded production sheets** — a reusable scene-level handoff for image prompts, motion, sound, transitions and review.
+- **End-to-end example** — a complete illustrative rain-and-dua production workflow.
+- **Output preview** — a storyboard mock-up showing the kind of structured plan a compatible LLM may produce.
 
-## Release and launch resources
+## Output preview
 
-- [Accessibility statement](ACCESSIBILITY.md)
-- [v0.1.0 release notes](RELEASE_NOTES.md)
-- [Public launch kit](LAUNCH_KIT.md)
-- [Project roadmap](ROADMAP.md)
+![NOORFRAME illustrative storyboard production-plan preview](docs/previews/storyboard-preview.svg)
+
+This is an illustrative design mock-up, not a screenshot from Claude or ChatGPT, not a generated video and not proof that NOORFRAME itself renders media. See the [preview guide](docs/previews/README.md).
 
 ## What NOORFRAME helps you create
 
-- Source-first Islamic story outlines and verification notes
-- Emotionally structured voiceovers
-- A consistent visual bible for each video
-- Scene-by-scene image-generation prompts
-- Image-to-video animation and camera-movement prompts
-- Sound design, subtitle, pacing, and editing directions
-- Platform adaptations for YouTube Shorts, Instagram/Facebook Reels, TikTok, and long-form video
+- Source-first story outlines and verification notes.
+- Emotionally structured voiceovers and voice direction.
+- A consistent visual bible and reusable cinematic presets.
+- Scene-by-scene image-generation prompts.
+- Image-to-video motion and camera-movement prompts.
+- Timecoded scene production sheets.
+- Sound design, subtitle, pacing and editing directions.
+- Platform adaptations for Shorts, Reels, TikTok and long-form video.
 
-NOORFRAME creates production instructions and creative direction. It does not generate images, video, or voice audio itself; use your preferred AI and editing tools for those steps.
+**Important:** NOORFRAME creates production instructions and creative direction. It does not generate images, video or voice audio itself. Use your preferred AI and media tools for those steps.
 
-## Signature visual language
+## Download
 
-- **Elemental storytelling:** light, water, wind, sand, stone, shadow, paper, and textiles.
-- **Architectural memory:** arches, courtyards, thresholds, passages, and distant city geometry.
-- **Tactile macro cinematography:** droplets, grain, fibres, ink, and weathered surfaces.
-- **One visual world per film:** limited palette, recurring motifs, consistent lens language.
-- **Restraint over spectacle:** purposeful negative space, natural sound, deliberate motion.
+1. Open the [NOORFRAME repository](https://github.com/shahriar19921/noorframe).
+2. Select **Code → Download ZIP**.
+3. Extract the archive and open the noorframe folder.
+4. Start with SKILL.md and follow the getting-started guide.
 
-This is an original creative framework, not a claim that no similar aesthetic exists anywhere online.
+## Use with Claude or ChatGPT
 
-## Download NOORFRAME
+The framework is written in Markdown and can be used with Claude, ChatGPT or another compatible LLM that can accept project instructions and reference files.
 
-You do not need to know Git or use the command line to download it.
+1. Upload or add SKILL.md to your project/conversation.
+2. Add the relevant files from references/ and templates/.
+3. Give the model a topic, audience, language, duration, platform and source material.
+4. Ask it to follow NOORFRAME and use the appropriate template.
+5. Review the source ledger and production plan before generating any media.
 
-1. Open the [NOORFRAME GitHub repository](https://github.com/shahriar19921/noorframe).
-2. Click the green **Code** button.
-3. Select **Download ZIP**.
-4. Once downloaded, extract/unzip the folder.
-5. Open the extracted **noorframe** folder. The main instruction file is `SKILL.md`.
-
-You can also download individual files directly from GitHub if you only need the main skill and selected references.
-
-## Use NOORFRAME with Claude
-
-### Option A — Claude Code (recommended for a project)
-
-1. Download and extract the repository, or clone it with Git.
-2. In the project where you use Claude Code, create this folder if it does not already exist:
-   `.claude/skills/noorframe/`
-3. Copy the NOORFRAME skill files into that folder. Keep the folder structure, including `SKILL.md`, `references/`, and `templates/`.
-4. Open that project in Claude Code.
-5. Ask Claude to use the NOORFRAME skill to plan your video.
+For a detailed handoff, include templates/scene-production-sheet.md. For an end-to-end example, see examples/rain-and-dua-production.md.
 
 Example prompt:
 
 ```text
-Use the NOORFRAME skill to create a 45-second vertical Islamic video
-about making dua during rain.
+Follow the NOORFRAME instructions. Create a 35-second vertical
+video about making dua during a difficult period.
 
 Audience: Muslim families and general audience.
-Language: English.
-Deliver: an emotionally engaging voiceover, a visual bible,
-7 timed scenes, image prompts, image-to-video prompts,
-camera directions, sound design, subtitles, and an editing timeline.
-Check religious claims and clearly mark anything that needs verification.
+Language: English. No people in the visuals.
+
+Use the reflective reminder preset. Deliver:
+a source/accuracy ledger, voiceover with delivery direction,
+visual bible, five timed scenes, image prompts, motion prompts,
+sound and transition notes, and a final human review checklist.
+
+Do not invent Quran or hadith references. Mark anything
+unverified as [VERIFY SOURCE]. Do not promise a specific
+outcome from dua.
 ```
 
-### Option B — Claude.ai
+### Claude Code
 
-If you use Claude in the browser rather than Claude Code:
+Copy the project skill into your Claude Code project's .claude/skills/noorframe/ directory, preserving SKILL.md, references/ and templates/.
 
-1. Download and extract the repository.
-2. Start a Claude Project or a new conversation.
-3. Add `SKILL.md` and the relevant files from `references/` and `templates/` to the Project knowledge or conversation, using the file-upload options available in your Claude account.
-4. Tell Claude: **"Follow the NOORFRAME instructions in the uploaded files. Use the relevant template for my video."**
-5. Give Claude your topic, duration, platform, language, audience, and any source material.
+### Claude.ai
 
-Claude's available upload and project features may vary by product and plan. This repository is a Claude skill/instruction pack; it is not a native Claude plugin or a one-click extension.
+Add SKILL.md and the relevant reference/template files to a Claude Project or conversation using the upload features available in your account.
 
-### Option C — Other AI and production tools
+### ChatGPT and other compatible LLMs
 
-The framework is written in Markdown and is tool-agnostic. You can adapt the prompts for your preferred image generator, video generator, voice platform, and editor. Always check each provider's terms, output limits, and media licences.
+Upload SKILL.md and the relevant supporting Markdown files, then explicitly ask the model to follow the NOORFRAME workflow. Feature availability depends on the product and plan.
 
-## Example request for your first video
+NOORFRAME is an instruction pack, not a native Claude or ChatGPT plugin, and it does not guarantee identical outputs across models.
 
-```text
-Use NOORFRAME to produce a 30-second YouTube Short about patience
-during hardship. Make it emotionally moving but never guilt-trip
-the viewer. Create a distinctive visual concept without people:
-use weather, water, architecture, and light. Include a complete
-voiceover, timed scene plan, image prompts, motion prompts,
-sound design, subtitle placement, and a final religious accuracy checklist.
-```
+## Project documentation
 
-## What's included now
+- [Documentation hub](docs/wiki/README.md)
+- [Technical case study](docs/case-study-noorframe.md)
+- [Output preview gallery](docs/previews/README.md)
+- [v0.2.0 release notes](RELEASE_NOTES.md)
+- [Changelog](CHANGELOG.md)
+- [Roadmap](ROADMAP.md)
+- [Accessibility statement](ACCESSIBILITY.md)
+- [Public launch kit](LAUNCH_KIT.md)
 
-- `SKILL.md` — main Claude skill and production workflow
-- `references/` — visual language, Islamic guidelines, camera directions, storytelling framework
-- `templates/` — YouTube Shorts, cinematic long-form, and Quranic story templates
-- `examples/` — illustrative briefs for dua and symbolic treatments of the stories of Musa and Yusuf
-- `tests/` — automated repository checks
-- `.github/workflows/test.yml` — GitHub Actions workflow to run the checks on pushes and pull requests
+## Repository structure
 
-## Roadmap: what to expect next
-
-The roadmap is a set of planned improvements, not features already included in this release. Progress will be reflected here as releases are published.
-
-### Planned for v0.2 — Production workflow upgrades
-
-- **Visual continuity bible:** reusable environment, prop, palette, lighting, and composition descriptions to help keep scenes consistent across a full video.
-- **Cinematic preset library:** distinctive visual treatments for reflective reminders, Quranic story environments, historical context, nature-based metaphors, and emotional short films.
-- **ElevenLabs voice direction:** pacing, pauses, emphasis, pronunciation notes, and scene-level voiceover timing. NOORFRAME will provide direction and text, not generate audio.
-- **Image-to-video prompt packs:** structured motion prompts for tools such as Kling and Runway, with tool-specific guidance where appropriate and without assuming provider features never verified.
-- **Scene production sheets:** clearer handoff tables with timecodes, narration, image prompt, motion prompt, sound, transition, and continuity notes.
-- **Expanded end-to-end examples:** complete sample workflows from research and script through prompts and editing plan.
-
-### Planned for v0.3 — Creator workflow and quality improvements
-
-- Reusable character and environment continuity profiles where human characters are appropriate and religious visual boundaries permit them.
-- More detailed long-form chapter planning and retention pacing.
-- Platform-specific export and publishing checklists for Shorts, Reels, TikTok, and long-form YouTube.
-- Prompt quality checks for missing scene details, inconsistent visual direction, and unsupported religious claims.
-- More example projects and community-contributed presets reviewed against the project guidelines.
-
-### Longer-term ideas
-
-- Optional prompt adapters for additional image and video tools.
-- A visual continuity worksheet that can be reused between projects.
-- Community contributions for languages, subtitles, and culturally appropriate visual references.
-- A lightweight production planner that turns an approved script into a shot-by-shot checklist.
-
-**How to follow progress:** watch or star the [GitHub repository](https://github.com/shahriar19921/noorframe) and check [Issues](https://github.com/shahriar19921/noorframe/issues) and [Releases](https://github.com/shahriar19921/noorframe/releases) for updates. Feature requests and constructive contributions are welcome.
+- SKILL.md — main orchestration instructions.
+- references/ — visual language, Islamic guidelines, camera direction, cinematic presets, voice direction and motion prompt packs.
+- templates/ — Shorts, long-form, Quranic stories and scene production sheet.
+- examples/ — worked production examples.
+- docs/previews/ — illustrative output preview.
+- tests/ — automated repository checks.
+- .github/workflows/test.yml — GitHub Actions test workflow.
 
 ## Religious integrity and responsible use
 
-- Never depict Allah or prophets. Follow the safeguards in `references/islamic-guidelines.md`.
-- Never invent Quranic verses, hadith wording, authenticity grades, quotations, historical details, or scholarly consensus.
-- Distinguish Quranic text from tafsir, historical reports, interpretation, and creative narration.
-- Do not present generated imagery as an authentic historical reconstruction.
+- Never depict Allah or prophets. Follow references/islamic-guidelines.md.
+- Never invent Quranic verses, hadith wording, authenticity grades, quotations, historical details or scholarly consensus.
+- Distinguish Quranic text from tafsir, historical reports, interpretation and creative narration.
+- Do not present generated imagery as authentic historical reconstruction.
 - Have religious material reviewed by a knowledgeable person before publication.
-- Check the rights and terms for generated or third-party images, video, voice, and music.
+- Check rights and terms for generated or third-party images, video, voice and music.
 
 Automated checks cannot establish theological correctness. Human review remains essential.
 
@@ -164,15 +129,15 @@ Requires Python 3.10 or later:
 python -m unittest discover -s tests -v
 ```
 
-The tests check repository structure, key content safeguards, templates, and internal links. They do not prove that generated videos look excellent or that every religious claim is correct.
+The tests check selected repository structure, required content safeguards, templates, examples and internal Markdown links. They do not execute Claude or ChatGPT, authenticate religious sources, generate media or evaluate rendered videos.
 
-## Contributing
+## Roadmap
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Please keep religious accuracy, respectful representation, and practical production quality at the centre of every contribution.
+The next planned iteration is v0.3.0, focused on prompt completeness and consistency checks, long-form chapter planning, platform export checklists and further examples. See ROADMAP.md.
 
-## Licence
+## Contributing and licence
 
-MIT. See [LICENSE](LICENSE).
+See CONTRIBUTING.md. The project is released under the MIT licence; see LICENSE.
 
 ---
 
