@@ -89,6 +89,10 @@ Upload SKILL.md and the relevant supporting Markdown files, then explicitly ask 
 
 NOORFRAME is an instruction pack, not a native Claude or ChatGPT plugin, and it does not guarantee identical outputs across models.
 
+## Publishing a GitHub release
+
+The repository includes a manual release workflow. To publish a version, open **Actions → Publish NOORFRAME release → Run workflow**, select the main branch, enter the semantic version tag (for this release: v0.2.0), and confirm whether it is a prerelease. The workflow creates the version tag and GitHub Release from the selected commit using RELEASE_NOTES.md. The v0.2.0 release is not public until this workflow completes successfully.
+
 ## Project documentation
 
 - [Documentation hub](docs/wiki/README.md)
